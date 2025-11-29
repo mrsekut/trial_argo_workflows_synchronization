@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.0/.schema/devbox.schema.json",
+  "packages": [
+    "kubectl@latest",
+    "kind@latest",
+    "argo@latest"
+  ],
+  "shell": {
+    "scripts": {
+      "kind-up": [
+        "kind create cluster --name argo"
+      ],
+      "kind-down": [
+        "kind delete cluster --name argo"
+      ],
+      "argo-install": [
+        "kubectl create namespace argo || true",
+        "kubectl apply -n argo -f https://github.com/argoproj/argo-workflows/releases/latest/download/install.yaml"
+      ]
+    }
+  }
+}
