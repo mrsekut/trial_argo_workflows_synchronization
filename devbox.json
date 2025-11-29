@@ -3,7 +3,8 @@
   "packages": [
     "kubectl@latest",
     "kind@latest",
-    "argo@latest"
+    "argo@latest",
+    "procps@latest"
   ],
   "shell": {
     "scripts": {

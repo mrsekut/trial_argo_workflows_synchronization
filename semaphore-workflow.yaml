@@ -1,0 +1,25 @@
+# Workflow 全体にセマフォを適用する基本例
+apiVersion: argoproj.io/v1alpha1
+kind: Workflow
+metadata:
+  generateName: semaphore-example-
+spec:
+  entrypoint: main
+
+  # ここでセマフォ（同期）を指定
+  synchronization:
+    semaphore:
+      configMapKeyRef:
+        name: my-semaphore              # ConfigMap 名
+        key: my-work-semaphore          # 同時実行上限値が入っているキー
+
+  templates:
+    - name: main
+      container:
+        image: alpine
+        command: ["sh", "-c"]
+        args:
+          - |
+            echo "start $(date)"
+            sleep 20
+            echo "end $(date)"

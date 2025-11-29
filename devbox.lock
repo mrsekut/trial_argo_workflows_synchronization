@@ -184,6 +184,43 @@
           "store_path": "/nix/store/vcy97mavll1fwawj02qr7lkkl0kl2q6y-kubectl-1.34.2"
         }
       }
+    },
+    "procps@latest": {
+      "last_modified": "2025-11-23T21:50:36Z",
+      "resolved": "github:NixOS/nixpkgs/ee09932cedcef15aaf476f9343d1dea2cb77e261#procps",
+      "source": "devbox-search",
+      "version": "4.0.4",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "2008",
+              "path": "/nix/store/wm039ipf2x9jl5d5c2hm6mv9crky671d-procps-1003.1-2008",
+              "default": true
+            }
+          ]
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sdjaypqzkny1nvgmjwl55jywa6c7v7kw-procps-4.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/sdjaypqzkny1nvgmjwl55jywa6c7v7kw-procps-4.0.4"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/v5lx2zmgp754ci64ln3m9f4j8bhvbgps-procps-4.0.4",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/v5lx2zmgp754ci64ln3m9f4j8bhvbgps-procps-4.0.4"
+        }
+      }
     }
   }
 }

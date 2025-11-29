@@ -1,0 +1,8 @@
+# セマフォの設定をするConfigMap
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: my-semaphore
+  namespace: default
+data:
+  my-work-semaphore: "2" # 同時に 2 つまで実行可能
